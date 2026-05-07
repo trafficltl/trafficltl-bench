@@ -1,0 +1,9 @@
+{
+  "stop": "vehicle comes to a complete halt",
+  "slow_down": "vehicle reduces its speed below the current level",
+  "proceed": "vehicle continues moving forward through the current path or intersection",
+  "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+  "turn_left": "vehicle makes a left turn at an intersection or junction",
+  "turn_right": "vehicle makes a right turn at an intersection or junction",
+  "maintain_speed": "vehicle continues at approximately the same speed"
+}
