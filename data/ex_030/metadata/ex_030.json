@@ -1,0 +1,16 @@
+{
+  "id": "ex_030",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign78_\\Sign66_111_Town04_Weather11_Sample8_Seed8\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "You may only drive a golf cart on golf courses or roadways that are designated for golf carts.",
+  "nl": "Anticipate small low-speed vehicles crossing into your path within the signed zone.",
+  "ltl": "G (golf_cart_zone_sign_visible -> (F golf_cart_crossing -> F (yield U golf_cart_clear)))",
+  "propositions": {
+    "golf_cart_zone_sign_visible": "a warning sign indicates golf carts may enter or cross ahead",
+    "golf_cart_crossing": "a golf cart is entering or crossing the vehicle's lane ahead",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "golf_cart_clear": "the golf cart has fully cleared the ego vehicle's travel path"
+  },
+  "visual_dependency": "The language refers to low-speed vehicles, but only the visual sign identifies them as golf carts and locates the active crossing zone."
+}

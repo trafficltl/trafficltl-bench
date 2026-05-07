@@ -1,0 +1,17 @@
+{
+  "id": "ex_006",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign46_\\Sign1_65_Town04_Weather25_Sample21_Seed23\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "There is a low place in the road. Go slowly and be ready to stop and turn around if the dip is filled with water.",
+  "nl": "Reduce speed for the upcoming road depression and be prepared to reverse course if it contains standing liquid.",
+  "ltl": "G (dip_warning_detected -> F (slow_down & ((dip_flooded -> F turn_around) & (!dip_flooded -> F past_dip))))",
+  "propositions": {
+    "dip_warning_detected": "the yellow diamond warning sign indicating a dip is visible to the vehicle",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "dip_flooded": "the low point in the road ahead is visibly filled with water",
+    "turn_around": "the vehicle safely reverses direction to avoid the hazard",
+    "past_dip": "the vehicle safely navigates through and exits the road depression"
+  },
+  "visual_dependency": "The text broadly advises caution for a 'road depression', but the image is necessary to recognize the specific 'DIP' sign and to continuously assess the physical environment to determine if standing water is present, which ultimately triggers the termination condition."
+}

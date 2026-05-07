@@ -1,0 +1,16 @@
+{
+  "id": "ex_056",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign44_\\Sign1_65_Town04_Weather25_Sample21_Seed23\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Reduction of Lanes. The right lane ends and traffic must merge left. Drivers in the left lane should allow others to merge smoothly.",
+  "nl": "Merge from the ending right lane into the continuing lane smoothly and early.",
+  "ltl": "G ((right_lane_ends_sign_visible & in_right_lane) -> F (merge_left U in_remaining_lane))",
+  "propositions": {
+    "right_lane_ends_sign_visible": "a warning sign indicates the right lane ends ahead",
+    "in_right_lane": "the vehicle is currently in the right lane that will terminate",
+    "merge_left": "the vehicle is actively moving left to avoid the ending lane",
+    "in_remaining_lane": "the vehicle is fully established in a continuing lane after the merge"
+  },
+  "visual_dependency": "The NL mentions a right-lane merge, and the image is needed to confirm lane-ending side and where the merge must be completed."
+}

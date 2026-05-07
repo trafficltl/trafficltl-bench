@@ -1,0 +1,17 @@
+{
+  "id": "ex_049",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign79_\\Sign1_65_Town04_Weather12_Sample17_Seed19\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slippery Surface. In wet weather, drive slowly. Don't speed up or brake quickly. Make turns at slow speeds.",
+  "nl": "Use a slower, smoother path when the signed low-traction segment also carries bicycle conflict risk.",
+  "ltl": "G (bicycle_slippery_warning_visible -> F (slow_down & smooth_controls U (bicyclist_clear | clear_of_slippery_zone)))",
+  "propositions": {
+    "bicycle_slippery_warning_visible": "a warning sign indicates bicycle presence with slippery-surface hazard",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "smooth_controls": "the vehicle avoids abrupt steering and abrupt braking inputs",
+    "bicyclist_clear": "no bicyclist remains in immediate conflict with the vehicle path",
+    "clear_of_slippery_zone": "the vehicle has exited the signed slippery roadway section"
+  },
+  "visual_dependency": "The language mentions low traction and cyclist risk abstractly; the image provides the exact composite warning sign that binds both hazards in this location."
+}

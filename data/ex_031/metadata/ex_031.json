@@ -1,0 +1,16 @@
+{
+  "id": "ex_031",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign86_\\Sign66_111_Town04_Weather23_Sample12_Seed12\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "A road crosses the main highway ahead.",
+  "nl": "Prepare to yield at the upcoming transport crossing interface indicated ahead.",
+  "ltl": "G (ferry_crossing_warning_visible -> F (approach_terminal_conflict U (yield U clear_of_terminal_conflict)))",
+  "propositions": {
+    "ferry_crossing_warning_visible": "a warning sign indicates a ferry/terminal crossing interface ahead",
+    "approach_terminal_conflict": "the vehicle is nearing the terminal crossing interaction area",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "clear_of_terminal_conflict": "the vehicle has passed beyond the crossing/terminal conflict area"
+  },
+  "visual_dependency": "The language mentions a transport crossing, while the image is needed to identify the exact sign and roadway geometry of the ferry interface."
+}

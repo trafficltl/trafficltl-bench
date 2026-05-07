@@ -1,0 +1,16 @@
+{
+  "id": "ex_109",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\warningconstruction_\\ConstructionObstacleTwoWays_Town12_Route1084_Weather5\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Be prepared to reduce your speed and use caution when directed to do so by a sign, flagger, or law enforcement officer.",
+  "nl": "Maintain a reduced-speed caution phase through the signed roadway disruption until the lane conflict resolves.",
+  "ltl": "G (construction_sign_visible -> F (slow_down & (work_zone_active U lane_conflict_cleared)))",
+  "propositions": {
+    "construction_sign_visible": "an orange diamond construction warning sign is visible on the roadside",
+    "work_zone_active": "the roadway ahead is constrained by construction-related traffic disruption",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "lane_conflict_cleared": "the obstructed construction conflict segment is fully cleared"
+  },
+  "visual_dependency": "The natural language refers to a disruption abstractly, but the images are required to identify the orange CONSTRUCTION AHEAD sign and the later presence of queued vehicles in-lane that define the sustained caution interval."
+}

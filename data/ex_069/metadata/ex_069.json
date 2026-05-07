@@ -1,0 +1,17 @@
+{
+  "id": "ex_069",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign80_\\Sign66_111_Town04_Weather19_Sample11_Seed11\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Pedestrians, hitchhikers, bicycles, animal-drawn vehicles, and motor-driven cycles/motor scooters (with 150 cubic centimeter displacement or less) are not allowed on limited-access highways.",
+  "nl": "Treat slow animal-drawn traffic ahead as a priority conflict and overtake with caution.",
+  "ltl": "G (horse_buggy_sign_visible -> (F horse_buggy_ahead -> F (slow_down U (safe_to_pass & past_buggy))))",
+  "propositions": {
+    "horse_buggy_sign_visible": "a warning sign indicates horse-drawn buggies may be on the roadway",
+    "horse_buggy_ahead": "a horse-drawn buggy is ahead in or near the travel lane",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "safe_to_pass": "passing can be completed with adequate gap and no opposing conflict",
+    "past_buggy": "the vehicle has fully and safely moved ahead of the buggy"
+  },
+  "visual_dependency": "The NL mentions slow animal-drawn traffic, but the image is needed to identify the horse-and-buggy warning sign that triggers this specific passing caution."
+}

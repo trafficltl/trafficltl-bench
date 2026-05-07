@@ -1,0 +1,16 @@
+{
+  "id": "ex_070",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign34_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slippery Surface. In wet weather, drive slowly. Don't speed up or brake quickly. Make turns at slow speeds.",
+  "nl": "In the potential ice-ahead zone, prioritize gentle speed and control transitions.",
+  "ltl": "G (ice_ahead_warning_visible -> F (slow_down & smooth_controls U clear_of_ice_risk_zone))",
+  "propositions": {
+    "ice_ahead_warning_visible": "a sign indicates potential ice ahead on the roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "smooth_controls": "the vehicle avoids abrupt throttle, brake, or steering inputs",
+    "clear_of_ice_risk_zone": "the vehicle has exited the segment associated with possible ice"
+  },
+  "visual_dependency": "The NL says potential low-friction risk; the image is required to identify the sign specifically as MAY BE ICE AHEAD."
+}

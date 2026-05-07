@@ -1,0 +1,17 @@
+{
+  "id": "ex_092",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign70_\\Sign1_65_Town04_Weather14_Sample18_Seed20\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "In Florida, the bicycle is legally defined as a vehicle and has all of the privileges, rights, and responsibilities on public roads (except limited access highways) that a motor vehicle operator does.",
+  "nl": "On this mixed-user roadway, maintain cooperative behavior and legal spacing with bicycle traffic.",
+  "ltl": "G (bicycle_share_sign_visible -> ((bicycle_present -> (yield_space & slow_down)) U clear_of_mixed_user_segment))",
+  "propositions": {
+    "bicycle_share_sign_visible": "a sign indicates roadway sharing obligations with bicyclists",
+    "bicycle_present": "one or more bicyclists are present in the active travel corridor",
+    "yield_space": "the vehicle preserves safe lateral and longitudinal space for bicyclists",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "clear_of_mixed_user_segment": "the vehicle has exited the segment governed by share-the-road signage"
+  },
+  "visual_dependency": "The NL says mixed-user roadway generally; the image is needed to identify this as a bicycle share-the-road sign and localize where it applies."
+}

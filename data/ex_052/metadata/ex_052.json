@@ -1,0 +1,16 @@
+{
+  "id": "ex_052",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign42_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "If you come to a flooded roadway, turn around and find another route.",
+  "nl": "At the posted high-water point, treat standing water as a hard no-entry condition.",
+  "ltl": "G (high_water_marker_visible -> (water_depth_unknown -> (F stop & G !proceed_into_water)))",
+  "propositions": {
+    "high_water_marker_visible": "a HIGH WATER warning marker/sign is visible near the roadway",
+    "water_depth_unknown": "water is present and depth/current cannot be reliably determined",
+    "stop": "vehicle comes to a complete halt",
+    "proceed_into_water": "the vehicle drives into the water-covered roadway section"
+  },
+  "visual_dependency": "The NL does not specify which water warning is present; the image identifies this as a HIGH WATER sign and frames the no-entry condition."
+}

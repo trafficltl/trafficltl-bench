@@ -1,0 +1,15 @@
+{
+  "id": "ex_018",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign77_\\Sign66_111_Town04_Weather19_Sample11_Seed11\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Maintain more than a four-second buffer zone between you and a motorcyclist",
+  "nl": "Keep additional spacing around the vulnerable two-wheeled traffic context indicated by the sign.",
+  "ltl": "G (motorcycle_warning_visible -> F (increase_gap U past_two_wheeler_zone))",
+  "propositions": {
+    "motorcycle_warning_visible": "a warning sign indicates increased caution around motorcycles",
+    "increase_gap": "the vehicle maintains greater headway and lateral margin than normal",
+    "past_two_wheeler_zone": "the vehicle has passed beyond the signed two-wheeler caution area"
+  },
+  "visual_dependency": "The sentence references spacing behavior, but only the image identifies that the warning context concerns motorcycles and where that caution zone begins."
+}

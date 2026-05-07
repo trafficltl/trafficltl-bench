@@ -1,0 +1,16 @@
+{
+  "id": "ex_162",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit5540_\\HighwayExit_Town13_Route704_Weather2\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Advisory Speed Sign. The fastest safe speed you should travel around the curve ahead.",
+  "nl": "Transition to a lower-speed maneuvering phase through the curved departure segment and maintain it until clear.",
+  "ltl": "G (exit_speed_sign_visible -> F (slow_down & (advisory_speed_respected U (ramp_curve_cleared)) & F exit_speed_sign_visible))",
+  "propositions": {
+    "exit_speed_sign_visible": "an advisory speed sign for the exit or ramp is visible",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "advisory_speed_respected": "vehicle speed remains at or below the advisory speed through the ramp segment",
+    "ramp_curve_cleared": "the vehicle has passed the core exit-ramp curvature hazard"
+  },
+  "visual_dependency": "The natural language references advisory speed behavior, while the images provide the ramp geometry and posted advisory context that determine the constrained speed phase and its termination."
+}

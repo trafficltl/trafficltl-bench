@@ -1,0 +1,15 @@
+{
+  "id": "ex_084",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign110_\\Sign66_111_Town04_Weather11_Sample8_Seed8\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Exit Speed. This sign lists the maximum safe speed for an exit ramp on an expressway. Slow down to the posted speed.",
+  "nl": "On the upcoming ramp departure, transition to the signed safe speed profile before curvature increases.",
+  "ltl": "G (exit_advisory_sign_visible -> F (speed_at_or_below_posted_exit_value U cleared_exit_ramp_curve))",
+  "propositions": {
+    "exit_advisory_sign_visible": "an exit speed sign with a maximum safe ramp speed is visible",
+    "speed_at_or_below_posted_exit_value": "vehicle speed is at or below the numeric value posted on the exit sign",
+    "cleared_exit_ramp_curve": "the vehicle has passed beyond the primary exit-ramp curve hazard"
+  },
+  "visual_dependency": "The NL mentions a signed speed profile, but the image is required to read the actual posted exit value and confirm ramp context."
+}

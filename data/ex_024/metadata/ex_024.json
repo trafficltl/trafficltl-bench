@@ -1,0 +1,17 @@
+{
+  "id": "ex_024",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign27_\\Sign1_65_Town04_Weather14_Sample18_Seed20\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Smoke from wildfires and controlled burning, fog and heavy rain will affect your ability to see.",
+  "nl": "In the marked low-visibility zone, lower your speed and switch to safer forward lighting.",
+  "ltl": "G (fog_area_sign_visible -> F (in_fog_zone & (slow_down & low_beam_on) U clear_of_fog_zone))",
+  "propositions": {
+    "fog_area_sign_visible": "a warning sign indicating a fog-prone roadway segment is visible",
+    "in_fog_zone": "the vehicle is currently traveling through the fog-designated roadway section",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "low_beam_on": "vehicle headlights are operating in low-beam mode",
+    "clear_of_fog_zone": "the vehicle has completely left the signed fog area"
+  },
+  "visual_dependency": "The NL mentions low visibility, but only the scene confirms the specific fog warning sign and local conditions requiring low beams instead of generic speed caution."
+}

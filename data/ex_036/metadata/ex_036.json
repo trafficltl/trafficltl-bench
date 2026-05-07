@@ -1,0 +1,16 @@
+{
+  "id": "ex_036",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign20_\\Sign1_65_Town04_Weather12_Sample17_Seed19\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slippery Surface. In wet weather, drive slowly. Don't speed up or brake quickly. Make turns at slow speeds.",
+  "nl": "Reduce speed through the unstable roadside hazard zone and maintain control until clear.",
+  "ltl": "G (rockfall_warning_visible -> F (slow_down & hazard_scan U clear_of_rockfall_zone))",
+  "propositions": {
+    "rockfall_warning_visible": "a warning sign indicates falling-rock or slide-area hazard ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "hazard_scan": "the vehicle actively monitors lane and shoulder for fallen debris or slope movement",
+    "clear_of_rockfall_zone": "the vehicle has passed beyond the unstable slope hazard area"
+  },
+  "visual_dependency": "The text says unstable terrain generally, while the image identifies the specific slide/rockfall warning sign and nearby slope conditions."
+}

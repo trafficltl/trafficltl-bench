@@ -1,0 +1,17 @@
+{
+  "id": "ex_044",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign48_\\Sign1_65_Town04_Weather8_Sample15_Seed16\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Advance Warning Sign. This is usually the first sign you see when approaching a highway-railroad crossing.",
+  "nl": "Begin rail-conflict preparation before reaching the crossing itself and hold caution through the approach.",
+  "ltl": "G (rail_advance_warning_visible -> F (approach_tracks & (slow_down U (tracks_verified_clear & cross_completed))))",
+  "propositions": {
+    "rail_advance_warning_visible": "a sign indicates a railroad crossing is approaching",
+    "approach_tracks": "the vehicle is in the approach segment leading to the tracks",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "tracks_verified_clear": "the track corridor has been visually verified clear of trains",
+    "cross_completed": "the vehicle has fully passed through the crossing"
+  },
+  "visual_dependency": "The NL refers to early rail preparation, but the image determines the specific advance warning sign and where the approach segment begins."
+}

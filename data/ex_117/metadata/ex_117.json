@@ -1,0 +1,18 @@
+{
+  "id": "ex_117",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\yield_\\OppositeVehicleRunningRedLight_Town07_Route368_Weather3\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Come to a complete stop at the stop line. Remain stopped until the light turns green.",
+  "nl": "Hold progression at the control point when the governing state requires a complete pause, then continue only after release.",
+  "ltl": "G (red_light_visible -> F (stop & (at_stop_line U green_light_visible) & F red_light_visible))",
+  "propositions": {
+    "red_light_visible": "a red traffic signal is visible at the controlled intersection",
+    "stop": "vehicle comes to a complete halt",
+    "at_stop_line": "vehicle is positioned at the marked stop line before entering the intersection",
+    "green_light_visible": "the signal changes to green for the ego lane",
+    "intersection_cleared": "the vehicle has safely crossed and cleared the intersection conflict zone",
+    "proceed": "vehicle continues moving forward through the current path or intersection"
+  },
+  "visual_dependency": "The instruction is generic about signal-controlled behavior, while the images provide the specific light state, lane alignment, and surrounding vehicle motion needed to determine when the response starts and when it ends."
+}

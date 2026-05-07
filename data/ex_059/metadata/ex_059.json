@@ -1,0 +1,15 @@
+{
+  "id": "ex_059",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign57_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Pavement Ends. The paved surface ahead changes to a gravel or earth road.",
+  "nl": "Prepare for transition onto unpaved surface and reduce speed before traction changes.",
+  "ltl": "G (pavement_ends_sign_visible -> F (slow_down U on_unpaved_surface))",
+  "propositions": {
+    "pavement_ends_sign_visible": "a warning sign indicates paved roadway ends ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "on_unpaved_surface": "the vehicle has entered the gravel/earth segment after pavement ends"
+  },
+  "visual_dependency": "The language indicates a surface transition, but the image is needed to confirm the exact pavement-ends sign and transition location."
+}

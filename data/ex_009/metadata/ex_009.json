@@ -1,0 +1,15 @@
+{
+  "id": "ex_009",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign43_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do not attempt to drive through the water! It's impossible to determine the depth or current and your vehicle could become submerged or swept away.",
+  "nl": "Avoid entering the hazard ahead at all costs, as its severity is unknown and potentially catastrophic.",
+  "ltl": "G (water_warning_detected -> (F stop & G !enter_water))",
+  "propositions": {
+    "water_warning_detected": "the yellow diamond 'WATER ON ROAD' warning sign is visible",
+    "stop": "vehicle comes to a complete halt",
+    "enter_water": "the vehicle proceeds forward into the visually flooded or indicated hazardous section of the roadway"
+  },
+  "visual_dependency": "The natural language instruction mandates avoiding an 'unknown hazard', but the image is necessary to identify the hazard as a flooded roadway which calls for absolute avoidance not just proceeding with caution."
+}

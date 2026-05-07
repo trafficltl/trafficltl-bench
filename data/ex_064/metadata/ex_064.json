@@ -1,0 +1,16 @@
+{
+  "id": "ex_064",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign100_\\Sign66_111_Town04_Weather23_Sample12_Seed12\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Truck Crossing. Watch for trucks entering or crossing the roadway.",
+  "nl": "At this heavy-vehicle ingress point, expect side-entry conflicts and preserve merge space.",
+  "ltl": "G (truck_entrance_sign_visible -> F (approaching_entry_point & (yield U truck_entry_conflict_clear)))",
+  "propositions": {
+    "truck_entrance_sign_visible": "a warning sign indicates trucks may enter from a side entrance",
+    "approaching_entry_point": "the vehicle is nearing the truck entrance merge point",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "truck_entry_conflict_clear": "no entering truck remains in conflict with the vehicle path"
+  },
+  "visual_dependency": "The NL refers to heavy-vehicle ingress abstractly; the image identifies this as a truck entrance sign and the exact side-entry geometry."
+}

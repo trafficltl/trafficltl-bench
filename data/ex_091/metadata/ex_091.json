@@ -1,0 +1,16 @@
+{
+  "id": "ex_091",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign58_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Pull over to the closest edge of the roadway immediately and stop until the emergency vehicle has passed",
+  "nl": "When priority responders create an immediate conflict, transition to edge-stop compliance.",
+  "ltl": "G (emergency_vehicle_approaching -> F (pull_over_edge & (stop U emergency_vehicle_passed)))",
+  "propositions": {
+    "emergency_vehicle_approaching": "an emergency vehicle with active warning devices is approaching in conflict with current travel",
+    "pull_over_edge": "the vehicle moves to the nearest safe roadway edge",
+    "stop": "vehicle comes to a complete halt",
+    "emergency_vehicle_passed": "the emergency vehicle has passed and no longer conflicts with travel"
+  },
+  "visual_dependency": "The NL references responder conflict generically; the image indicates active emergency context and defines the correct edge-stop response setting."
+}

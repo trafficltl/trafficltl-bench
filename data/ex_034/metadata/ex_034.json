@@ -1,0 +1,16 @@
+{
+  "id": "ex_034",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign92_\\Sign66_111_Town04_Weather2_Sample4_Seed4\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Report the crash to the law enforcement if it involves a large animal such as a bear, deer, or farm animal.",
+  "nl": "Stay alert for the specific wildlife hazard shown on the roadside warning marker.",
+  "ltl": "G (bear_crossing_sign_visible -> (F bear_near_road -> F (slow_down U bear_clear)))",
+  "propositions": {
+    "bear_crossing_sign_visible": "a wildlife warning sign depicting a bear is visible",
+    "bear_near_road": "a bear is on or immediately adjacent to the traveled roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "bear_clear": "the bear is no longer within the vehicle's conflict path"
+  },
+  "visual_dependency": "The NL hides the species, but the image is needed to identify that the warning is specifically for bear crossings rather than another animal type."
+}

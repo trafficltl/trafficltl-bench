@@ -1,0 +1,16 @@
+{
+  "id": "ex_077",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign35_\\Sign1_65_Town04_Weather20_Sample20_Seed22\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Hold the wheel firmly and steer in a straight line.",
+  "nl": "In the vibration-warning segment, maintain directional stability and avoid abrupt corrective maneuvers.",
+  "ltl": "G (rumble_strips_warning_visible -> F (firm_wheel_hold & straight_line_tracking U clear_of_rumble_segment))",
+  "propositions": {
+    "rumble_strips_warning_visible": "a sign indicates rumble strips or heavy vibration features ahead",
+    "firm_wheel_hold": "the steering control remains firm and deliberate",
+    "straight_line_tracking": "the vehicle maintains stable straight-line lane tracking through vibration",
+    "clear_of_rumble_segment": "the vehicle has exited the rumble-strip segment"
+  },
+  "visual_dependency": "The NL references vibration-related control, and the image identifies the RUMBLE STRIPS sign versus other pavement disturbance warnings."
+}

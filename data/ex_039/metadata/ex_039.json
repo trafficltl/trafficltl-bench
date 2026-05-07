@@ -1,0 +1,17 @@
+{
+  "id": "ex_039",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign39_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "If you come to a flooded roadway, turn around and find another route.",
+  "nl": "At the marked high-water location, avoid commitment into standing-water depth uncertainty.",
+  "ltl": "G (high_water_sign_visible -> F ((water_covering_lane -> (stop & G !enter_water_segment)) U clear_of_high_water_segment))",
+  "propositions": {
+    "high_water_sign_visible": "a sign indicates a high-water hazard point on the roadway",
+    "water_covering_lane": "standing water is visibly covering the drivable lane ahead",
+    "stop": "vehicle comes to a complete halt",
+    "enter_water_segment": "the vehicle proceeds into the water-covered segment",
+    "clear_of_high_water_segment": "the vehicle is no longer within the high-water hazard area"
+  },
+  "visual_dependency": "The NL omits sign wording details; the image is needed to identify this as a HIGH WATER warning rather than a generic flood caution."
+}

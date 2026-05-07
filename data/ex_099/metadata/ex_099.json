@@ -1,0 +1,16 @@
+{
+  "id": "ex_099",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign83_\\Sign66_111_Town04_Weather2_Sample4_Seed4\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Be prepared to stop especially when following buses or trucks; many are required to stop at railroad crossings even when gates are up/lights are not flashing.",
+  "nl": "For this intersection warning, prioritize early conflict scanning and preserve a yielding posture until safe.",
+  "ltl": "G (intersection_warning_visible -> F (early_conflict_scan & yielding_posture U safe_intersection_passage))",
+  "propositions": {
+    "intersection_warning_visible": "a sign indicates elevated intersection conflict risk ahead",
+    "early_conflict_scan": "the vehicle scans cross-approaches before reaching the conflict line",
+    "yielding_posture": "the vehicle maintains ready-to-yield behavior while approaching the intersection",
+    "safe_intersection_passage": "the vehicle has crossed the intersection without active conflict"
+  },
+  "visual_dependency": "The NL references intersection caution generally; the image determines the specific warning type and concrete approach geometry."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ex_098",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign11_\\Sign66_111_Town04_Weather11_Sample8_Seed8\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do Not Enter. On one-way streets and roadways where you may not enter.",
+  "nl": "Before entering the terminal street segment, commit to a non-through exit strategy.",
+  "ltl": "G (no_outlet_warning_visible -> F (preselect_exit_maneuver U completed_departure_from_terminal_street))",
+  "propositions": {
+    "no_outlet_warning_visible": "a sign indicates the current street does not continue through",
+    "preselect_exit_maneuver": "the vehicle has selected a left, right, or turnaround departure plan",
+    "completed_departure_from_terminal_street": "the vehicle has fully exited the no-outlet street"
+  },
+  "visual_dependency": "The NL avoids naming sign text explicitly; the image identifies this as a no-outlet condition and where departure must occur."
+}

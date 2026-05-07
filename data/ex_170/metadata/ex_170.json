@@ -1,0 +1,16 @@
+{
+  "id": "ex_170",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit5540_\\MergerIntoSlowTraffic_Town13_Route627_Weather3\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Merging Traffic. Ahead another traffic lane joins the one you are on. Watch for other traffic and yield the right-of-way when necessary.",
+  "nl": "Coordinate entry into an active flow by reducing speed and yielding until alignment with surrounding traffic is achieved.",
+  "ltl": "G (merge_required -> F (slow_down & (merge_required U merged_into_flow)))",
+  "propositions": {
+    "merge_required": "lane geometry or traffic pattern requires merging behavior",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "merged_into_flow": "the vehicle has completed merge alignment with surrounding traffic flow"
+  },
+  "visual_dependency": "The instruction states merge behavior generally, while the images show lane topology and nearby vehicle placement that determine when yielding is necessary and when merge completion is achieved."
+}

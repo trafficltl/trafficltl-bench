@@ -1,0 +1,17 @@
+{
+  "id": "ex_025",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign41_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "If you come to a flooded roadway, turn around and find another route.",
+  "nl": "Treat the coastal segment as tide-sensitive and avoid entering once water encroachment is active.",
+  "ltl": "G (high_tide_flood_warning_visible -> F ((high_tide_active -> (stop & G !enter_floodwater)) U clear_of_tide_zone))",
+  "propositions": {
+    "high_tide_flood_warning_visible": "a sign indicates roadway flooding risk associated with high tide",
+    "high_tide_active": "tide-driven water is actively encroaching on the road segment",
+    "stop": "vehicle comes to a complete halt",
+    "enter_floodwater": "the vehicle proceeds into visibly flooded roadway",
+    "clear_of_tide_zone": "the vehicle has left the high-tide flood-prone segment"
+  },
+  "visual_dependency": "The NL references tide sensitivity generally, while the image identifies that the flooding warning is tied to high tide rather than ordinary rainwater."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_100",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign60_\\Sign1_65_Town04_Weather25_Sample21_Seed23\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "School Sign. You are near a school. Watch for children at all times, not just during school hours.",
+  "nl": "Near this play-related warning area, maintain reduced speed and continuous child-edge anticipation.",
+  "ltl": "G (play_area_warning_visible -> F (slow_down & sustained_child_edge_monitoring U clear_of_play_warning_area))",
+  "propositions": {
+    "play_area_warning_visible": "a warning sign indicates children may be active near the roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "sustained_child_edge_monitoring": "the vehicle continuously monitors edges for child movement into the lane",
+    "clear_of_play_warning_area": "the vehicle has exited the play-area warning segment"
+  },
+  "visual_dependency": "The NL gives general play-area caution, while the image identifies the specific children-at-play style warning sign and its active segment."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_040",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign60_\\Sign1_65_Town04_Weather20_Sample20_Seed22\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Watch for children at all times, not just during school hours.",
+  "nl": "In the signed neighborhood segment, reduce pace and scan for sudden child movement.",
+  "ltl": "G (children_at_play_sign_visible -> F (slow_down & heightened_child_scan U past_play_area))",
+  "propositions": {
+    "children_at_play_sign_visible": "a warning sign indicates children may be present near the roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "heightened_child_scan": "the vehicle actively monitors sidewalks/edges for sudden child entry",
+    "past_play_area": "the vehicle has exited the roadway section associated with the children warning"
+  },
+  "visual_dependency": "The text mentions possible child movement, but the frame identifies the specific children-at-play sign and the immediate roadside context where that risk is active."
+}

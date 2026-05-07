@@ -1,0 +1,17 @@
+{
+  "id": "ex_026",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign45_\\Sign1_65_Town04_Weather14_Sample18_Seed20\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Reduction of Lanes. The right lane ends and traffic must merge left. Drivers in the left lane should allow others to merge smoothly.",
+  "nl": "Shift out of the terminating lane in time and coordinate smoothly with nearby vehicles.",
+  "ltl": "G ((right_lane_ends_sign_visible & in_right_lane) -> F (signal_left & (merge_left U in_left_lane)))",
+  "propositions": {
+    "right_lane_ends_sign_visible": "a warning sign shows the right lane will terminate and traffic must merge left",
+    "in_right_lane": "the vehicle is currently traveling in the right lane that will end",
+    "signal_left": "the vehicle activates the left turn signal before changing lanes",
+    "merge_left": "the vehicle is actively moving from the ending right lane into the adjacent left lane",
+    "in_left_lane": "the vehicle has completed the merge and is fully within the left lane"
+  },
+  "visual_dependency": "The wording says a lane terminates, but the image is needed to determine that the right lane specifically ends and that a leftward merge is required."
+}

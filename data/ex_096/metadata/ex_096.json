@@ -1,0 +1,16 @@
+{
+  "id": "ex_096",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign25_\\Sign1_65_Town04_Weather3_Sample23_Seed44\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "The wind gust force can cause the rider to lose control.",
+  "nl": "In this lateral-force warning zone, preserve rider-protection margins by moderating speed and steering aggression.",
+  "ltl": "G (crosswind_rider_risk_sign_visible -> F (speed_moderated & gentle_steering_inputs U clear_of_crosswind_rider_zone))",
+  "propositions": {
+    "crosswind_rider_risk_sign_visible": "a warning sign indicates gust force can destabilize riders",
+    "speed_moderated": "the vehicle remains at reduced speed to maintain control margins",
+    "gentle_steering_inputs": "steering corrections remain smooth and non-aggressive under wind force",
+    "clear_of_crosswind_rider_zone": "the vehicle has exited the wind-gust rider-risk segment"
+  },
+  "visual_dependency": "The NL speaks about lateral-force caution generally; the image identifies rider-specific wind risk signage that triggers this policy."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ex_151",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\stop_\\OppositeVehicleTakingPriority_Town12_Route1038_Weather23\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Cross Road. A road crosses the main highway ahead. Look to the left and right for other traffic.",
+  "nl": "Handle a crossing conflict zone by moderating speed and waiting for a safe maneuver window before committing.",
+  "ltl": "G (intersection_conflict_visible -> F (yield & (slow_down U safe_gap_available) & F intersection_conflict_visible))",
+  "propositions": {
+    "intersection_conflict_visible": "an intersection conflict area is visible ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "safe_gap_available": "a safe movement gap appears for the intended maneuver",
+    "proceed": "vehicle continues moving forward through the current path or intersection",
+    "intersection_cleared": "the vehicle has fully cleared the intersection conflict zone"
+  },
+  "visual_dependency": "The language references intersection caution broadly, but the images provide turning geometry, opposing traffic behavior, and temporal gap changes that ground the trigger and termination conditions."
+}

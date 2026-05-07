@@ -1,0 +1,15 @@
+{
+  "id": "ex_042",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign3_\\Sign66_111_Town04_Weather13_Sample9_Seed9\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Advisory Speed Sign. The fastest safe speed you should travel",
+  "nl": "Comply with the posted advisory speed through the upcoming ramp/curve segment.",
+  "ltl": "G (advisory_speed_sign_visible -> F (advisory_speed_respected U clear_of_curve_hazard))",
+  "propositions": {
+    "advisory_speed_sign_visible": "an advisory-speed warning sign is visible for the upcoming ramp/curve",
+    "advisory_speed_respected": "vehicle speed stays at or below the sign's advisory value",
+    "clear_of_curve_hazard": "the vehicle has passed the roadway geometry the advisory applies to"
+  },
+  "visual_dependency": "The language says to follow advisory speed, but the image is required to read the specific numeric value such as 25 MPH or 35 MPH."
+}

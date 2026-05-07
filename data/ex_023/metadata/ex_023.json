@@ -1,0 +1,16 @@
+{
+  "id": "ex_023",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign65_\\Sign1_65_Town04_Weather12_Sample17_Seed19\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "School Crossing. Slow down and watch for children crossing the road. Stop if necessary.",
+  "nl": "In the signed zone, assume vulnerable crossing behavior with delayed hazard awareness and drive defensively.",
+  "ltl": "G (blind_child_area_sign_visible -> F (slow_down & enhanced_crosswalk_scan U clear_of_blind_child_zone))",
+  "propositions": {
+    "blind_child_area_sign_visible": "a warning sign indicates an area with blind child crossing risk",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "enhanced_crosswalk_scan": "the vehicle performs increased scanning of edges and crossing points for delayed-detection pedestrian movement",
+    "clear_of_blind_child_zone": "the vehicle has exited the blind-child warning segment"
+  },
+  "visual_dependency": "The NL does not name the special-needs context; only the image reveals this is specifically a blind child area sign."
+}

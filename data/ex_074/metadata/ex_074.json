@@ -1,0 +1,16 @@
+{
+  "id": "ex_074",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign81_\\Sign66_111_Town04_Weather7_Sample6_Seed6\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Watch for trucks entering or crossing the roadway.",
+  "nl": "Before entering the constrained-height structure, verify compatibility with posted vertical limits.",
+  "ltl": "G (low_clearance_sign_visible -> F ((height_check_complete & !vehicle_too_tall) -> proceed_under_structure))",
+  "propositions": {
+    "low_clearance_sign_visible": "a sign indicates limited vertical clearance ahead",
+    "height_check_complete": "the vehicle has evaluated its own height against the posted limit",
+    "vehicle_too_tall": "vehicle height exceeds the posted clearance threshold",
+    "proceed_under_structure": "the vehicle enters and passes under the low-clearance structure"
+  },
+  "visual_dependency": "The NL mentions vertical compatibility generally, while the image provides the posted clearance value and exact structure context."
+}

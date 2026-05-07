@@ -1,0 +1,16 @@
+{
+  "id": "ex_072",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign24_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slow down and maintain control through uneven roadway sections.",
+  "nl": "For a repeated disturbance section, hold reduced speed and stable control across multiple events.",
+  "ltl": "G (multiple_bumps_warning_visible -> F (slow_down & maintain_stability U cleared_bump_series))",
+  "propositions": {
+    "multiple_bumps_warning_visible": "a sign indicates a section containing multiple bumps",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "maintain_stability": "the vehicle maintains controlled steering and throttle across repeated vertical disturbances",
+    "cleared_bump_series": "the vehicle has exited the full multi-bump roadway section"
+  },
+  "visual_dependency": "The NL references repeated disturbances, and the image distinguishes a bumps-series sign from a single-bump warning."
+}

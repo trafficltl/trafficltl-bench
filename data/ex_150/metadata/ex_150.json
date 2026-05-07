@@ -1,0 +1,17 @@
+{
+  "id": "ex_150",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\warningaccident_\\AccidentTwoWays_Town12_Route1455_Weather14\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Observe Right-of-Way. Allow pedestrians to cross, pull over and stop for emergency vehicles, and don\u2019t enter an intersection where you will interfere with other traffic.",
+  "nl": "Respond to a disrupted traffic corridor by reducing pace and waiting for a viable continuation channel.",
+  "ltl": "G (hazard_ahead_visible -> F ((slow_down & yield) U safe_path_open & F yield))",
+  "propositions": {
+    "hazard_ahead_visible": "a blocked, crashed, or constrained traffic scene is visible ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "safe_path_open": "a conflict-free path becomes available ahead",
+    "proceed": "vehicle continues moving forward through the current path or intersection"
+  },
+  "visual_dependency": "The natural language mentions a hazard ahead, but the images provide concrete evidence of blocked lanes/obstacles and changing traffic queues that define when yielding and safe progression are required."
+}

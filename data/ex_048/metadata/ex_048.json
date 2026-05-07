@@ -1,0 +1,18 @@
+{
+  "id": "ex_048",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign8_\\Sign66_111_Town04_Weather9_Sample7_Seed7\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do Not Enter. On one-way streets and roadways where you may not enter.",
+  "nl": "In wet conditions, decelerate and set up a safe exit before the roadway closes out.",
+  "ltl": "G (dead_end_sign_visible -> F (slow_down & ((turn_left | turn_right | turn_around) U clear_of_dead_end)))",
+  "propositions": {
+    "dead_end_sign_visible": "a dead-end warning sign is visible ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "turn_left": "vehicle makes a left turn at an intersection or junction",
+    "turn_right": "vehicle makes a right turn at an intersection or junction",
+    "turn_around": "the vehicle performs a safe maneuver to reverse travel direction",
+    "clear_of_dead_end": "the vehicle has left the roadway segment that terminates ahead"
+  },
+  "visual_dependency": "The NL references a closure generally, while the image confirms a dead-end warning and rainy pavement context that motivate earlier speed reduction."
+}

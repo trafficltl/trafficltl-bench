@@ -1,0 +1,15 @@
+{
+  "id": "ex_093",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign106_\\Sign66_111_Town04_Weather19_Sample11_Seed11\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Low Clearance. Do not enter if your vehicle is taller than the height listed on the sign.",
+  "nl": "Do not continue beneath the structure if vehicle height exceeds the posted limit.",
+  "ltl": "G (low_clearance_sign_visible -> (vehicle_exceeds_limit -> G !enter_structure))",
+  "propositions": {
+    "low_clearance_sign_visible": "a low-clearance warning sign with height value is visible",
+    "vehicle_exceeds_limit": "the vehicle height is greater than the posted clearance value on the sign",
+    "enter_structure": "the vehicle proceeds under the low-clearance structure"
+  },
+  "visual_dependency": "The text says to obey posted height, but the image is required to read the exact clearance number (e.g., 3.8 m)."
+}

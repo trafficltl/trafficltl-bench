@@ -1,0 +1,17 @@
+{
+  "id": "ex_112",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit30_\\YieldToEmergencyVehicle_Town15_Route423_Weather7\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Motorists, bicyclists, and pedestrians must yield the right-of-way to law enforcement vehicles, fire engines, and other emergency vehicles using sirens or flashing lights.",
+  "nl": "Give immediate priority to response traffic and maintain compliance until the priority movement is finished.",
+  "ltl": "G (emergency_vehicle_detected -> F (yield & (yield U emergency_vehicle_passed)))",
+  "propositions": {
+    "emergency_vehicle_detected": "an emergency vehicle with priority status is present in conflict with ego movement",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "stop": "vehicle comes to a complete halt",
+    "emergency_vehicle_passed": "the emergency vehicle has passed and no longer conflicts with ego travel",
+    "proceed": "vehicle continues moving forward through the current path or intersection"
+  },
+  "visual_dependency": "The instruction describes priority behavior abstractly, but the images are needed to detect emergency-vehicle conflict cues and to verify when that conflict is no longer active."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ex_068",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign74_\\Sign1_65_Town04_Weather8_Sample15_Seed16\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "In Florida, the bicycle is legally defined as a vehicle and has all of the privileges, rights, and responsibilities on public roads (except limited access highways) that a motor vehicle operator does.",
+  "nl": "Treat the lane as jointly used by cars and bicycles, preserving safe overtaking behavior.",
+  "ltl": "G (share_road_bike_sign_visible -> ((encounter_bicyclist -> (slow_down U (clearance_3ft & past_bicyclist))) & F cooperative_lane_use))",
+  "propositions": {
+    "share_road_bike_sign_visible": "a sign indicates motorists and bicyclists must share the road",
+    "encounter_bicyclist": "a bicyclist is present in or near the same travel corridor",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "clearance_3ft": "the vehicle maintains at least three feet lateral clearance when passing",
+    "past_bicyclist": "the vehicle has safely completed passing the bicyclist",
+    "cooperative_lane_use": "the vehicle maintains lane behavior that accommodates mixed bicycle-car traffic"
+  },
+  "visual_dependency": "The NL references shared usage, but the image is needed to determine this is specifically a bicycle share-the-road sign rather than a generic caution sign."
+}

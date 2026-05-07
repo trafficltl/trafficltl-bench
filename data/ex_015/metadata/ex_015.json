@@ -1,0 +1,16 @@
+{
+  "id": "ex_015",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign76_\\Sign66_111_Town04_Weather11_Sample8_Seed8\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do not follow too closely behind a motorcycle because they have the ability to stop more quickly than other vehicles.",
+  "nl": "Maintain a greater following distance behind the vulnerable vehicle type depicted on the sign, as it can halt abruptly.",
+  "ltl": "G (motorcycle_ahead -> (increased_gap U (past_motorcycle | lane_change)))",
+  "propositions": {
+    "motorcycle_ahead": "a motorcycle is traveling in the ego vehicle's lane directly in front of it",
+    "increased_gap": "vehicle maintains a larger following distance than standard to allow for sudden stops",
+    "past_motorcycle": "the motorcycle has turned off or is otherwise no longer obstructing the vehicle's path",
+    "lane_change": "the ego vehicle actively maneuvers into an adjacent lane"
+  },
+  "visual_dependency": "The text references a 'vulnerable vehicle type', but the image is required to identify that the hazard specifically relates to a motorcycle, triggering the specific rule regarding their unique stopping capabilities."
+}

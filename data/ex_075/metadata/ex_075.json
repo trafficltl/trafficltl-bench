@@ -1,0 +1,16 @@
+{
+  "id": "ex_075",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign50_\\Sign1_65_Town04_Weather3_Sample23_Seed44\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Trains are often traveling faster than they appear and they cannot stop quickly. Don\u2019t try to \u201cbeat the train;\u201d the train always wins",
+  "nl": "At the rail-transit crossing context, prioritize conservative gap judgment before crossing.",
+  "ltl": "G (tram_crossing_warning_visible -> F (judge_train_gap_conservatively U (tracks_clear & crossing_completed)))",
+  "propositions": {
+    "tram_crossing_warning_visible": "a warning sign indicates an active tram/light-rail crossing ahead",
+    "judge_train_gap_conservatively": "the vehicle requires a conservative non-conflict interval before entering tracks",
+    "tracks_clear": "no train/tram occupies or is imminently entering the crossing conflict zone",
+    "crossing_completed": "the vehicle has fully passed through the track crossing"
+  },
+  "visual_dependency": "The NL omits modal specifics; the image identifies this as a tram crossing warning, which changes how crossing conflict is interpreted."
+}

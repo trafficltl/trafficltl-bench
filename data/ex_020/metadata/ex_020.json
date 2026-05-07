@@ -1,0 +1,16 @@
+{
+  "id": "ex_020",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign15_\\Sign66_111_Town04_Weather15_Sample10_Seed10\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "plan what you will do if a child runs or rides into the street.",
+  "nl": "In this child-risk zone, pre-commit to an immediate conflict response if a fast entrant appears.",
+  "ltl": "G (child_hazard_zone_visible -> F (prepared_emergency_response U (child_conflict -> yield_until_child_clear)))",
+  "propositions": {
+    "child_hazard_zone_visible": "a sign indicates elevated risk of sudden child entry near the roadway",
+    "prepared_emergency_response": "the vehicle maintains a preplanned braking/yield response state",
+    "child_conflict": "a child runs or rides into the vehicle's immediate path",
+    "yield_until_child_clear": "the vehicle yields and holds until the child is clear of the conflict zone"
+  },
+  "visual_dependency": "The NL intentionally omits the specific warning category; the image provides the child-related sign context needed to interpret when emergency preparation is required."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_097",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign57_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Pavement Ends. The paved surface ahead changes to a gravel or earth road.",
+  "nl": "At this advisory disturbance segment, reduce speed and avoid abrupt lane changes until terrain normalizes.",
+  "ltl": "G (road_disturbance_advisory_visible -> F (slow_down & avoid_abrupt_lateral_moves U clear_of_disturbance_advisory_zone))",
+  "propositions": {
+    "road_disturbance_advisory_visible": "a warning sign indicates an upcoming roadway disturbance requiring caution",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "avoid_abrupt_lateral_moves": "the vehicle avoids sudden lane changes or sharp steering transitions",
+    "clear_of_disturbance_advisory_zone": "the vehicle has passed beyond the disturbance advisory segment"
+  },
+  "visual_dependency": "The NL references advisory disturbance broadly; the image determines the exact sign semantics and where disturbance risk starts."
+}

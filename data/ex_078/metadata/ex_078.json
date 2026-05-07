@@ -1,0 +1,16 @@
+{
+  "id": "ex_078",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign17_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slippery Surface. In wet weather, drive slowly. Don't speed up or brake quickly. Make turns at slow speeds.",
+  "nl": "Within this debris-prone segment, use proactive hazard scanning and moderated pace until terrain risk subsides.",
+  "ltl": "G (slide_debris_warning_visible -> F (proactive_debris_scan & reduced_speed U beyond_slide_debris_zone))",
+  "propositions": {
+    "slide_debris_warning_visible": "a sign indicates slide/debris hazard affecting the roadway",
+    "proactive_debris_scan": "the vehicle continuously scans lane and shoulder for loose debris encroachment",
+    "reduced_speed": "the vehicle remains below normal cruising speed for reaction margin",
+    "beyond_slide_debris_zone": "the vehicle has passed beyond the debris-prone area"
+  },
+  "visual_dependency": "The NL avoids specific sign naming; the image clarifies this is a slide/debris warning context distinct from other terrain hazards."
+}

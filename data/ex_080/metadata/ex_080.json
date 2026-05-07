@@ -1,0 +1,15 @@
+{
+  "id": "ex_080",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign38_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do not attempt to drive through the water!",
+  "nl": "Treat the roadway as already inundated and execute immediate non-entry route reversal.",
+  "ltl": "G (active_flooding_visible -> F (stop_before_water_edge & F turn_around_route))",
+  "propositions": {
+    "active_flooding_visible": "the roadway ahead is visibly flooded at the current time",
+    "stop_before_water_edge": "the vehicle stops prior to contacting the flooded section",
+    "turn_around_route": "the vehicle transitions to a reverse-direction route away from floodwater"
+  },
+  "visual_dependency": "The NL presumes current inundation, but the image confirms that flooding is already present rather than only a warning possibility."
+}

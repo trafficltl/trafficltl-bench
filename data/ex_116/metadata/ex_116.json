@@ -1,0 +1,16 @@
+{
+  "id": "ex_116",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit2515_\\CrossingBicycleFlow_Town12_Route1068_Weather2\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Bicycle Crossing. A bike-way crosses the roadway ahead. Watch for bicyclists.",
+  "nl": "Treat two-wheeled crossing activity as a temporary right-of-way constraint before resuming normal flow.",
+  "ltl": "G (bicycle_crossing_active -> F (slow_down & (yield U (bicycle_conflict_clear))))",
+  "propositions": {
+    "bicycle_crossing_active": "a bicyclist is entering or occupying the crossing path ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "bicycle_conflict_clear": "the bicyclist has fully cleared the ego vehicle path"
+  },
+  "visual_dependency": "The text does not specify the exact crossing actor, but the images reveal whether pedestrians or bicyclists occupy the conflict path and whether that conflict has cleared by the end of the sequence."
+}

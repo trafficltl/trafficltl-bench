@@ -1,0 +1,15 @@
+{
+  "id": "ex_073",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign5_\\Sign66_111_Town04_Weather9_Sample7_Seed7\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Divided Highway Ends. The divided highway ends 350 to 500 feet ahead.",
+  "nl": "In the loop-layout segment, avoid assuming a direct through path and plan directional commitment early.",
+  "ltl": "G (loop_layout_warning_visible -> F (route_commitment_decided U clear_of_loop_constraints))",
+  "propositions": {
+    "loop_layout_warning_visible": "a sign indicates loop-street geometry with constrained path continuation",
+    "route_commitment_decided": "the vehicle has selected a viable turn/continuation decision before reaching closure",
+    "clear_of_loop_constraints": "the vehicle has passed beyond the loop-constrained section"
+  },
+  "visual_dependency": "The NL avoids naming the exact sign; the image identifies loop-street geometry and where through travel ceases."
+}

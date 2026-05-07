@@ -1,0 +1,16 @@
+{
+  "id": "ex_016",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign1_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slow down and be prepared for sudden changes in vehicle motion over uneven pavement.",
+  "nl": "For a single abrupt road disturbance ahead, reduce speed and stabilize steering through one event.",
+  "ltl": "G (single_bump_warning_visible -> F (slow_down & (brace_for_vertical_motion U past_single_bump)))",
+  "propositions": {
+    "single_bump_warning_visible": "a warning sign indicates one pronounced bump ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "brace_for_vertical_motion": "the vehicle maintains controlled steering and throttle through expected vertical disturbance",
+    "past_single_bump": "the vehicle has traversed and cleared the single bump feature"
+  },
+  "visual_dependency": "The NL references one abrupt disturbance, and the image confirms this is a single-bump sign rather than a bumps-in-series warning."
+}

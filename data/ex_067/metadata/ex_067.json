@@ -1,0 +1,16 @@
+{
+  "id": "ex_067",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign52_\\Sign1_65_Town04_Weather12_Sample17_Seed19\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Low Clearance. Do not enter if your vehicle is taller than the height listed on the sign.",
+  "nl": "Avoid entering the marked hazard if your vehicle profile risks scraping or getting stuck.",
+  "ltl": "G (low_ground_clearance_sign_visible -> (insufficient_clearance -> (F stop & G !enter_hump_zone)))",
+  "propositions": {
+    "low_ground_clearance_sign_visible": "a warning sign indicates low vehicle ground clearance risk ahead",
+    "insufficient_clearance": "the ego vehicle's geometry cannot safely clear the upcoming vertical profile",
+    "stop": "vehicle comes to a complete halt",
+    "enter_hump_zone": "the vehicle proceeds into the raised crossing/hump area"
+  },
+  "visual_dependency": "The instruction references geometric clearance, but the image provides the specific low-clearance warning sign and road profile that determine whether entry is unsafe."
+}

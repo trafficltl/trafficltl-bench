@@ -1,0 +1,17 @@
+{
+  "id": "ex_192",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit90_\\InterurbanAdvancedActorFlow_Town06_Route330_Weather18\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Yield Ahead. Yield sign ahead. Slow down and be prepared to stop or adjust speed to traffic.",
+  "nl": "Apply temporally sustained caution in the active hazard context until continuation conditions are explicitly clear.",
+  "ltl": "G (hazard_context_visible -> F ((yield | slow_down) U route_clear))",
+  "propositions": {
+    "hazard_context_visible": "a roadway hazard context is visible and requires caution",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "route_clear": "the forward conflict path becomes clear enough for safe continuation",
+    "proceed": "vehicle continues moving forward through the current path or intersection"
+  },
+  "visual_dependency": "The natural language is intentionally lossy; the images provide the specific hazard objects and evolving traffic interactions needed to ground the temporal trigger, sustained constraint, and completion condition."
+}

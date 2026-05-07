@@ -1,0 +1,16 @@
+{
+  "id": "ex_013",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign61_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Watch for children at all times",
+  "nl": "In the marked child-sensitive area, reduce speed and be prepared to stop for sudden crossings.",
+  "ltl": "G (child_warning_visible -> F (slow_down & heightened_child_scan U clear_of_child_zone))",
+  "propositions": {
+    "child_warning_visible": "a sign indicates heightened child presence near the roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "heightened_child_scan": "the vehicle actively monitors sidewalks and edges for sudden child entry",
+    "clear_of_child_zone": "the vehicle has left the area associated with the child warning"
+  },
+  "visual_dependency": "The phrase 'child-sensitive area' is intentionally lossy; the image is necessary to identify that the warning specifically concerns a deaf child area rather than a generic school sign."
+}

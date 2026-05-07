@@ -1,0 +1,17 @@
+{
+  "id": "ex_130",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\stop_\\VanillaNonSignalizedTurnEncounterStopsign_Town12_Route879_Weather21\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Stop Sign Ahead. Slow down and be ready to stop.",
+  "nl": "Execute full control-point compliance before entering the shared conflict area and then complete the maneuver safely.",
+  "ltl": "G (stop_control_visible -> F ((stop | conflict_scan_complete) U proceed))",
+  "propositions": {
+    "stop_control_visible": "a stop-control sign or stop requirement is visible ahead",
+    "stop": "vehicle comes to a complete halt",
+    "conflict_scan_complete": "the vehicle has checked conflicting approaches for safe entry",
+    "proceed": "vehicle continues moving forward through the current path or intersection",
+    "junction_cleared": "the vehicle has completed the controlled junction maneuver"
+  },
+  "visual_dependency": "The text calls for controlled stopping, but the images are necessary to identify stop-control context, cross-approach occupancy, and when a safe proceed condition becomes available."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_090",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign84_\\Sign66_111_Town04_Weather7_Sample6_Seed6\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Pedestrian Crossing. Watch for people crossing the street. Slow down or stop to yield for pedestrians.",
+  "nl": "Give walkway users priority at the marked crossing and hold position until they clear.",
+  "ltl": "G (pedestrian_crossing_sign_visible -> (F pedestrian_in_crosswalk -> F (yield U crosswalk_clear)))",
+  "propositions": {
+    "pedestrian_crossing_sign_visible": "a warning sign indicates a pedestrian crossing ahead",
+    "pedestrian_in_crosswalk": "one or more pedestrians are inside the marked crosswalk conflict area",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "crosswalk_clear": "no pedestrian remains in the ego lane's crosswalk conflict path"
+  },
+  "visual_dependency": "The text refers to walkway users generally, while the image confirms a pedestrian-crossing sign and the location of the marked crossing zone."
+}

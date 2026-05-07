@@ -1,0 +1,17 @@
+{
+  "id": "ex_007",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign72_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Florida law requires that you give bicyclists a minimum of three feet of clearance and use caution/slow speed when driving next to or passing them",
+  "nl": "Provide the legally required spatial buffer and reduce your pace when navigating around the vulnerable road users indicated by the warning sign.",
+  "ltl": "G ((in_warning_zone & passing_bicyclist) -> ((slow_down & clearance_3ft) U past_bicyclist))",
+  "propositions": {
+    "in_warning_zone": "the vehicle is traveling in the area immediately following the bicycle warning sign",
+    "passing_bicyclist": "the vehicle is driving next to or actively overtaking a bicyclist",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "clearance_3ft": "the vehicle maintains a minimum lateral distance of three feet from the bicyclist",
+    "past_bicyclist": "the vehicle has completely overtaken and is safely ahead of the bicyclist"
+  },
+  "visual_dependency": "The natural language instruction generically references 'vulnerable road users' and a 'spatial buffer', but the image is necessary to identify that the sign specifically warns of bicyclists, which brings the 3-foot clearance rule."
+}

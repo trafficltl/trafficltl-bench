@@ -1,0 +1,16 @@
+{
+  "id": "ex_095",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign49_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slow down when approaching railroad crossings.",
+  "nl": "Approach the angled rail crossing more slowly and confirm safe alignment before crossing.",
+  "ltl": "G (skewed_rail_crossing_sign_visible -> F (slow_down & (align_for_crossing U tracks_clear_and_crossed)))",
+  "propositions": {
+    "skewed_rail_crossing_sign_visible": "a warning sign indicates a railroad crossing at an oblique/skewed angle",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "align_for_crossing": "the vehicle is positioned to cross the angled tracks with stable steering alignment",
+    "tracks_clear_and_crossed": "the track area is clear and the vehicle has fully traversed the crossing"
+  },
+  "visual_dependency": "The NL notes an angled crossing, but only the image provides the skewed-rail warning sign and roadway-track geometry needed for precise approach behavior."
+}

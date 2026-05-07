@@ -1,0 +1,17 @@
+{
+  "id": "ex_057",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign54_\\Sign1_65_Town04_Weather20_Sample20_Seed22\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Any driver, bicyclist or pedestrian approaching a railroad-highway crossing must stop if the warning devices are flashing.",
+  "nl": "At this rail approach, treat warning activation as a strict stop condition before crossing.",
+  "ltl": "G (rail_signal_context_visible -> ((warning_devices_active -> F stop_before_tracks) & (warning_devices_inactive -> F cautious_crossing_complete)))",
+  "propositions": {
+    "rail_signal_context_visible": "the vehicle is at a railroad crossing with active warning devices",
+    "warning_devices_active": "crossing lights/gates/bells indicate an approaching train",
+    "stop_before_tracks": "the vehicle stops before the track boundary",
+    "warning_devices_inactive": "crossing warnings are not currently activated",
+    "cautious_crossing_complete": "the vehicle crosses after caution and fully clears the tracks"
+  },
+  "visual_dependency": "The text references activation logic, but only the image indicates whether rail warning devices are present and active at this crossing."
+}

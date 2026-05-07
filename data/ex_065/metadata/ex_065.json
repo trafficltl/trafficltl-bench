@@ -1,0 +1,16 @@
+{
+  "id": "ex_065",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign93_\\Sign66_111_Town04_Weather9_Sample7_Seed7\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Animal Crossing. The animal pictured on the sign is common in the area; watch for animals crossing the road particularly during twilight and at nighttime.",
+  "nl": "Expect the specific animal shown on the warning plaque to move across the road.",
+  "ltl": "G (duck_crossing_sign_visible -> (F duck_crossing -> F (slow_down U duck_clear)))",
+  "propositions": {
+    "duck_crossing_sign_visible": "a wildlife warning sign depicting ducks is visible",
+    "duck_crossing": "one or more ducks are entering or crossing the roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "duck_clear": "all ducks have cleared the vehicle's path of travel"
+  },
+  "visual_dependency": "The text hides the animal identity, while the frame reveals the duck-crossing sign and surrounding context that determine the specific hazard response."
+}

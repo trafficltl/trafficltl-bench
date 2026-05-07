@@ -1,0 +1,17 @@
+{
+  "id": "ex_066",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign56_\\Sign1_65_Town04_Weather3_Sample23_Seed44\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Emergency Vehicle Crossing. Watch for emergency vehicles entering or crossing the roadway.",
+  "nl": "If the entrance beacon is active, give priority to responding units emerging onto the road.",
+  "ltl": "G ((fire_truck_entry_sign_visible & signal_flashing) -> (F fire_truck_entering -> F (yield U fire_truck_clear)))",
+  "propositions": {
+    "fire_truck_entry_sign_visible": "a sign warns that fire trucks may enter from a station driveway",
+    "signal_flashing": "the associated warning beacon/light for the fire-truck entrance is actively flashing",
+    "fire_truck_entering": "a fire truck is entering or crossing into the roadway from the station access",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "fire_truck_clear": "the fire truck has fully cleared the roadway conflict zone"
+  },
+  "visual_dependency": "The NL depends on activation status, and only the image can verify the specific fire-truck entrance sign and whether the warning signal is flashing."
+}

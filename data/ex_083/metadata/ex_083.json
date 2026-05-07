@@ -1,0 +1,15 @@
+{
+  "id": "ex_083",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign94_\\Sign66_111_Town04_Weather9_Sample7_Seed7\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Animal Crossing. The animal pictured on the sign is common in the area; watch for animals crossing the road particularly during twilight and at nighttime.",
+  "nl": "In this livestock-risk segment, anticipate roadway intrusions and lower speed preemptively.",
+  "ltl": "G (livestock_warning_visible -> (slow_down U livestock_path_clear))",
+  "propositions": {
+    "livestock_warning_visible": "a sign indicates livestock crossing risk in this segment",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "livestock_path_clear": "no livestock are occupying or entering the travel conflict path"
+  },
+  "visual_dependency": "The NL refers to livestock risk generally, while the image identifies the specific crossing sign and local movement corridor."
+}

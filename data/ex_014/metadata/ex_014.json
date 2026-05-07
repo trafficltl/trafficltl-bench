@@ -1,0 +1,16 @@
+{
+  "id": "ex_014",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign48_\\Sign1_65_Town04_Weather14_Sample18_Seed20\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Advance Warning Sign. This is usually the first sign you see when approaching a highway-railroad crossing.",
+  "nl": "Prepare for the specific track intersection indicated by the initial warning sign ahead.",
+  "ltl": "G (railroad_warning_visible -> F (at_crossing & (yield U clear_tracks)))",
+  "propositions": {
+    "railroad_warning_visible": "the circular yellow advance warning sign for a railroad is detected",
+    "at_crossing": "the vehicle has reached the physical highway-railroad intersection",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "clear_tracks": "the railroad tracks are visually clear of approaching trains"
+  },
+  "visual_dependency": "There is a vague mention of a 'track intersection', but the image is needed to identify the specific circular yellow advance warning sign, which dictates the protocol for approaching a highway-railroad crossing."
+}

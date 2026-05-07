@@ -1,0 +1,17 @@
+{
+  "id": "ex_012",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign7_\\Sign66_111_Town04_Weather5_Sample5_Seed5\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do Not Enter. On one-way streets and roadways where you may not enter.",
+  "nl": "Avoid continuing into the terminating roadway shown ahead and choose an alternate maneuver.",
+  "ltl": "G (no_outlet_sign_visible -> F ((turn_left | turn_right | turn_around) U clear_of_terminus))",
+  "propositions": {
+    "no_outlet_sign_visible": "a warning sign indicates the roadway ahead does not continue through",
+    "turn_left": "vehicle makes a left turn at an intersection or junction",
+    "turn_right": "vehicle makes a right turn at an intersection or junction",
+    "turn_around": "the vehicle performs a safe maneuver to reverse travel direction",
+    "clear_of_terminus": "the vehicle is no longer committed to the terminating roadway"
+  },
+  "visual_dependency": "The language only says the road terminates; the image determines that this exact segment is a no-outlet condition and where the safe exit maneuver must begin."
+}

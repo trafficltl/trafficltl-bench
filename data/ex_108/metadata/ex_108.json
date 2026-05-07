@@ -1,0 +1,17 @@
+{
+  "id": "ex_108",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit2515_\\VanillaSignalizedTurnEncounterGreenLight_Town12_Route869_Weather11\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Traffic signals are placed at intersections to keep traffic moving and to help prevent crashes.",
+  "nl": "Continue through the controlled movement while still accommodating conflicts that emerge during passage.",
+  "ltl": "G (green_light_visible -> F ((cross_traffic_conflict -> yield) & (proceed U intersection_cleared)))",
+  "propositions": {
+    "green_light_visible": "a green traffic signal is visible for the ego lane",
+    "proceed": "vehicle continues moving forward through the current path or intersection",
+    "cross_traffic_conflict": "cross traffic is encroaching on the intersection conflict space",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "intersection_cleared": "the vehicle has fully exited the intersection area"
+  },
+  "visual_dependency": "The instruction is generic about signal-controlled behavior, while the images provide the specific light state, lane alignment, and surrounding vehicle motion needed to determine when the response starts and when it ends."
+}

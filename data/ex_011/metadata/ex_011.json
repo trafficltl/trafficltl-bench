@@ -1,0 +1,16 @@
+{
+  "id": "ex_011",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign29_\\Sign1_65_Town04_Weather8_Sample15_Seed16\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "During a storm, you should drive slower than the posted speed limit.",
+  "nl": "Reduce your traveling pace during the indicated adverse weather event.",
+  "ltl": "G (storm_sign_detected -> F (slow_down & (speed_below_limit U past_storm_area)))",
+  "propositions": {
+    "storm_sign_detected": "a warning sign indicating a severe storm area is visible",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "speed_below_limit": "vehicle travels at a speed strictly less than the standard posted speed limit for that road",
+    "past_storm_area": "vehicle has successfully navigated entirely out of the designated severe weather zone"
+  },
+  "visual_dependency": "The text broadly mentions an 'adverse weather event', but the image provides the explicit 'SEVERE STORM AREA' warning sign."
+}

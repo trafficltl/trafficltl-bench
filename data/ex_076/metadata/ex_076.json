@@ -1,0 +1,16 @@
+{
+  "id": "ex_076",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign105_\\Sign66_111_Town04_Weather2_Sample4_Seed4\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Do not enter if your vehicle is taller than the height listed on the sign.",
+  "nl": "Bypass the structure ahead if your vehicle exceeds the indicated maximum vertical dimension.",
+  "ltl": "G (approaching_structure -> (vehicle_height_gt_12_6 -> F stop & G !enter_structure))",
+  "propositions": {
+    "approaching_structure": "the vehicle is moving towards the overpass or bridge indicated by the warning sign",
+    "vehicle_height_gt_12_6": "the ego vehicle's total height is greater than 12 feet and 6 inches",
+    "stop": "vehicle comes to a complete halt before the hazard",
+    "enter_structure": "the vehicle travels directly underneath the low clearance structure"
+  },
+  "visual_dependency": "The natural language instruction says to obey the 'indicated maximum vertical dimension', but visually processing the image is required to read the exact restriction of '12 - 6' from the yellow diamond sign."
+}

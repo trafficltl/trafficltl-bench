@@ -1,0 +1,16 @@
+{
+  "id": "ex_085",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign67_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "School Crossing. Slow down and watch for children crossing the road. Stop if necessary.",
+  "nl": "In this neurodivergent-child caution zone, use slower movement and elevated edge scanning for sudden entry.",
+  "ltl": "G (autistic_child_area_sign_visible -> F (slow_down & anticipatory_edge_scan U clear_of_autistic_child_zone))",
+  "propositions": {
+    "autistic_child_area_sign_visible": "a warning sign indicates an autistic child area near the roadway",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "anticipatory_edge_scan": "the vehicle increases scanning of roadway edges for abrupt child entry behavior",
+    "clear_of_autistic_child_zone": "the vehicle has exited the autistic-child warning segment"
+  },
+  "visual_dependency": "The NL avoids naming the exact sign class; the image is needed to identify this as an autistic child area warning rather than a generic child sign."
+}

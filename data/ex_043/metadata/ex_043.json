@@ -1,0 +1,17 @@
+{
+  "id": "ex_043",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign9_\\Sign66_111_Town04_Weather13_Sample9_Seed9\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Divided Highway Ends. The divided highway ends 350 to 500 feet ahead.",
+  "nl": "Do not continue straight indefinitely; plan an alternate maneuver before the roadway terminates.",
+  "ltl": "G (dead_end_sign_visible -> F ((turn_left | turn_right | turn_around) U clear_of_dead_end))",
+  "propositions": {
+    "dead_end_sign_visible": "a warning sign indicates the current roadway has no through continuation",
+    "turn_left": "vehicle makes a left turn at an intersection or junction",
+    "turn_right": "vehicle makes a right turn at an intersection or junction",
+    "turn_around": "the vehicle performs a safe maneuver to reverse travel direction",
+    "clear_of_dead_end": "the vehicle is no longer committed to the terminating roadway segment"
+  },
+  "visual_dependency": "The NL does not state what kind of termination is ahead; the image provides the dead-end sign and lane context that require a planned exit maneuver."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_033",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign55_\\Sign1_65_Town04_Weather8_Sample15_Seed16\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Emergency Vehicle Crossing. Watch for emergency vehicles entering or crossing the roadway.",
+  "nl": "Approach the marked entrance expecting priority responders to appear with little notice.",
+  "ltl": "G (emergency_crossing_sign_visible -> (F emergency_vehicle_entering -> F (yield U emergency_vehicle_clear)))",
+  "propositions": {
+    "emergency_crossing_sign_visible": "a warning sign indicates emergency vehicles may enter/cross ahead",
+    "emergency_vehicle_entering": "an emergency vehicle is actively entering or crossing the ego path",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "emergency_vehicle_clear": "the emergency vehicle has completely passed through the conflict area"
+  },
+  "visual_dependency": "The sentence references responders abstractly, while the image provides the specific emergency-vehicle crossing sign and the exact entry location to monitor."
+}

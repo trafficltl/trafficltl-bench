@@ -1,0 +1,17 @@
+{
+  "id": "ex_027",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign99_\\Sign66_111_Town04_Weather23_Sample12_Seed12\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Drivers entering a road from a driveway, alley, or roadside must yield to vehicles already on the main road.",
+  "nl": "Expect an obscured entrance point ahead and moderate speed to handle sudden vehicle movements.",
+  "ltl": "G (hidden_driveway_sign_visible -> (approaching_driveway_conflict -> F (cover_brake & F (yield U driveway_clear))))",
+  "propositions": {
+    "hidden_driveway_sign_visible": "a sign indicates a driveway entrance may be obscured",
+    "approaching_driveway_conflict": "the vehicle is nearing the hidden driveway merge point",
+    "cover_brake": "the vehicle enters a braking-ready control state",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "driveway_clear": "no entering/exiting driveway vehicle remains in conflict"
+  },
+  "visual_dependency": "The NL says an obscured entrance exists, but the image determines this is a hidden driveway warning and localizes the exact merge conflict area."
+}

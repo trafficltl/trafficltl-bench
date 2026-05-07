@@ -1,0 +1,16 @@
+{
+  "id": "ex_063",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign22_\\Sign1_65_Town04_Weather3_Sample23_Seed44\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Avoid risky driving times: bad weather",
+  "nl": "For weather-sensitive stability conditions in this segment, reduce speed and preserve steering authority.",
+  "ltl": "G (weather_instability_warning_visible -> F (slow_down & maintain_stable_heading U clear_of_weather_risk_segment))",
+  "propositions": {
+    "weather_instability_warning_visible": "a warning sign indicates weather-related driving instability risk",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "maintain_stable_heading": "the vehicle avoids abrupt directional changes and maintains controlled lane tracking",
+    "clear_of_weather_risk_segment": "the vehicle has exited the weather-risk warning area"
+  },
+  "visual_dependency": "The text says bad weather generally, but the image identifies the specific weather-hazard sign that defines when this control policy is triggered."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_021",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign26_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Increase space when there is: inclement weather, gusty winds, wet or icy roads, bad road conditions",
+  "nl": "Compensate for strong lateral wind conditions by reducing speed and maintaining stable lane position.",
+  "ltl": "G (wind_warning_visible -> F (slow_down & lane_stable U clear_of_wind_zone))",
+  "propositions": {
+    "wind_warning_visible": "a roadside warning indicates strong or gusty crosswind conditions",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "lane_stable": "the vehicle remains centered and controlled within its lane despite wind effects",
+    "clear_of_wind_zone": "the vehicle has exited the segment associated with the wind warning"
+  },
+  "visual_dependency": "The natural language says to handle wind, but the image is needed to identify the specific warning sign and the precise location where gust risk is active."
+}

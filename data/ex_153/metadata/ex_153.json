@@ -1,0 +1,17 @@
+{
+  "id": "ex_153",
+  "source": "IDKB_datset\\driving_road_data\\bench2drive\\limit60km_\\ConstructionObstacle_Town05_Route71_Weather19\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Be prepared to reduce your speed and use caution when directed to do so by a sign, flagger, or law enforcement officer.",
+  "nl": "Adopt a cautious movement profile through a constrained roadway segment until normal operating space returns.",
+  "ltl": "G (construction_sign_visible -> F ((slow_down | maintain_speed) U clear_of_work_zone))",
+  "propositions": {
+    "construction_sign_visible": "an orange construction warning sign is visible near the roadway",
+    "work_zone_active": "the lane or shoulder ahead is affected by active work-zone constraints",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "maintain_speed": "vehicle continues at approximately the same speed",
+    "clear_of_work_zone": "the vehicle has passed beyond the constrained work-zone area"
+  },
+  "visual_dependency": "The natural language references a constrained hazard context, but the images are required to identify the orange construction warning sign and to observe traffic buildup around the work-zone corridor that drives the sustained caution behavior."
+}

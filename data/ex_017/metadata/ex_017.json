@@ -1,0 +1,15 @@
+{
+  "id": "ex_017",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign105_\\Sign66_111_Town04_Weather15_Sample10_Seed10\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Low Clearance. Do not enter if your vehicle is taller than the height listed on the sign.",
+  "nl": "Do not proceed through the structure ahead if your vehicle exceeds the maximum vertical limit indicated.",
+  "ltl": "G (low_clearance_visible -> (vehicle_exceeds_12_ft_6_in -> G !enter_structure))",
+  "propositions": {
+    "low_clearance_visible": "the yellow diamond sign denoting a low clearance ahead is detected",
+    "vehicle_exceeds_12_ft_6_in": "the actual height of the ego vehicle is greater than 12 feet and 6 inches",
+    "enter_structure": "the vehicle proceeds forward under the low clearance bridge or overpass"
+  },
+  "visual_dependency": "The natural language instruction tells the driver to obey the 'maximum vertical limit indicated', but the image is strictly required to read the exact numerical restriction of '12 - 6' from the sign."
+}

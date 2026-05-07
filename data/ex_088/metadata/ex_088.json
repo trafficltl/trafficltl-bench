@@ -1,0 +1,17 @@
+{
+  "id": "ex_088",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign46_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Dip. There is a low place in the road. Go slowly and be ready to stop and turn around if the dip is filled with water.",
+  "nl": "At this marked road sag, adopt low-speed traversal with explicit stop-or-reverse contingency.",
+  "ltl": "G (road_sag_warning_visible -> F (controlled_entry_speed & ((standing_water_detected -> F halt_and_reverse) | (!standing_water_detected -> F sag_crossing_complete))))",
+  "propositions": {
+    "road_sag_warning_visible": "a warning sign indicates a roadway sag/dip ahead",
+    "controlled_entry_speed": "the vehicle reduces speed before entering the sag area",
+    "standing_water_detected": "water is detected pooling in the sag section",
+    "halt_and_reverse": "the vehicle stops and reverses direction to avoid the hazard",
+    "sag_crossing_complete": "the vehicle has safely crossed and exited the sag"
+  },
+  "visual_dependency": "The NL references a sag hazard abstractly; the image identifies the exact sign and whether pooled water currently triggers reversal."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_046",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign53_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "When approaching a highway-railroad crossing, slow down and be ready to stop.",
+  "nl": "Treat the rail approach as high risk and yield conservatively before crossing.",
+  "ltl": "G (high_speed_train_warning_visible -> F (slow_down & (yield U tracks_clear_and_crossed)))",
+  "propositions": {
+    "high_speed_train_warning_visible": "a warning sign states trains may exceed 80 MPH at this crossing",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "tracks_clear_and_crossed": "the rail path is clear and the vehicle has completely crossed the tracks"
+  },
+  "visual_dependency": "The NL says rail risk is elevated, but only the image supplies the specific high-speed-train sign that justifies stricter approach behavior."
+}

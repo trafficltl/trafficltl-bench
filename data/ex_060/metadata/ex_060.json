@@ -1,0 +1,17 @@
+{
+  "id": "ex_060",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign46_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Dip. There is a low place in the road. Go slowly and be ready to stop and turn around if the dip is filled with water.",
+  "nl": "Approach the low-profile roadway sag with speed moderation and explicit route-reversal contingency.",
+  "ltl": "G (dip_hazard_sign_visible -> F (preemptive_slowdown & ((visible_standing_water -> F execute_turnaround) | (!visible_standing_water -> F cleared_sag_zone))))",
+  "propositions": {
+    "dip_hazard_sign_visible": "a warning sign indicates a dip/road sag ahead",
+    "preemptive_slowdown": "the vehicle slows before entering the low point",
+    "visible_standing_water": "water is visibly pooled in the roadway dip",
+    "execute_turnaround": "the vehicle performs a safe turnaround maneuver",
+    "cleared_sag_zone": "the vehicle has passed beyond the dip area"
+  },
+  "visual_dependency": "The NL is abstract about roadway profile; the image is needed to identify the DIP sign and evaluate whether pooled water is present in the sag."
+}

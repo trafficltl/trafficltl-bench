@@ -1,0 +1,16 @@
+{
+  "id": "ex_058",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign27_\\Sign1_65_Town04_Weather25_Sample21_Seed23\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Smoke from wildfires and controlled burning, fog and heavy rain will affect your ability to see.",
+  "nl": "In the low visibility segment, reduce speed and use visibility-preserving headlight behavior.",
+  "ltl": "G (fog_area_sign_visible -> F (slow_down & low_beam_on U clear_of_fog_zone))",
+  "propositions": {
+    "fog_area_sign_visible": "a sign indicates fog-related low visibility ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "low_beam_on": "the vehicle uses low-beam headlights",
+    "clear_of_fog_zone": "the vehicle has left the fog-warning segment"
+  },
+  "visual_dependency": "The text states low visibility, but only the image identifies the fog-area sign and where that restricted-visibility segment begins."
+}

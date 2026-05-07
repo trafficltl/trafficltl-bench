@@ -1,0 +1,16 @@
+{
+  "id": "ex_071",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign91_\\Sign66_111_Town04_Weather5_Sample5_Seed5\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Look for possible danger",
+  "nl": "In the marked overhead-risk corridor, apply caution behavior without assuming normal clearance conditions.",
+  "ltl": "G (special_hazard_sign_visible -> F (slow_down & elevated_context_scan U clear_of_special_hazard_zone))",
+  "propositions": {
+    "special_hazard_sign_visible": "a warning sign indicates an atypical local hazard context",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "elevated_context_scan": "the vehicle broadens scanning across nonstandard hazard cues around the roadway",
+    "clear_of_special_hazard_zone": "the vehicle has passed beyond the signed special hazard area"
+  },
+  "visual_dependency": "The NL intentionally avoids naming the hazard class; the image provides the specific sign semantics needed to interpret what danger to anticipate."
+}

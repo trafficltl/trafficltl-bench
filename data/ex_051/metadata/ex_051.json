@@ -1,0 +1,18 @@
+{
+  "id": "ex_051",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign69_\\Sign1_65_Town04_Weather8_Sample15_Seed16\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Bicycle Crossing. A bike-way crosses the roadway ahead. Watch for bicyclists.",
+  "nl": "Expect bike traffic to cross in the marked area and keep a legal lateral buffer.",
+  "ltl": "G (bicycle_crossing_sign_visible -> ((F bicyclist_conflict) -> F (yield U (bicyclist_clear & (passing_bicyclist -> clearance_3ft)))))",
+  "propositions": {
+    "bicycle_crossing_sign_visible": "a warning sign indicates bicyclists may cross or enter ahead",
+    "bicyclist_conflict": "a bicyclist is entering, crossing, or occupying the vehicle's immediate path",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "passing_bicyclist": "the vehicle is overtaking a bicyclist traveling in the same direction",
+    "clearance_3ft": "the vehicle maintains at least three feet of lateral distance from a bicyclist",
+    "bicyclist_clear": "the bicyclist is no longer in conflict with the planned path"
+  },
+  "visual_dependency": "The NL says to expect bike traffic, but only the visual sign and lane context identify this as an active bicycle crossing zone requiring yielding and spacing."
+}

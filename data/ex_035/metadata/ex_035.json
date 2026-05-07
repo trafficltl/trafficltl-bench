@@ -1,0 +1,16 @@
+{
+  "id": "ex_035",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign5_\\Sign66_111_Town04_Weather15_Sample10_Seed10\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Divided Highway Ends. The divided highway ends 350 to 500 feet ahead.",
+  "nl": "Follow the neighborhood loop routing ahead and avoid assuming a through continuation.",
+  "ltl": "G (loop_street_warning_visible -> F ((turn_left | turn_right) U clear_of_loop_segment))",
+  "propositions": {
+    "loop_street_warning_visible": "a warning sign indicates the approaching street forms a loop/non-through layout",
+    "turn_left": "vehicle makes a left turn at an intersection or junction",
+    "turn_right": "vehicle makes a right turn at an intersection or junction",
+    "clear_of_loop_segment": "the vehicle has exited the loop street section"
+  },
+  "visual_dependency": "The NL references loop routing, but the image is necessary to identify the specific loop-style warning and where through travel ends."
+}

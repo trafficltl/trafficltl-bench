@@ -1,0 +1,16 @@
+{
+  "id": "ex_005",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign80_\\Sign66_111_Town04_Weather23_Sample12_Seed12\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "The animal pictured on the sign is common in the area; watch for animals crossing the road particularly during twilight and at nighttime.",
+  "nl": "Be prepared for the specific moving hazard depicted on the warning sign to cross the roadway.",
+  "ltl": "G (in_warning_zone -> (F buggy_crossing -> F (yield U buggy_cleared)))",
+  "propositions": {
+    "in_warning_zone": "vehicle is traveling on the stretch of road immediately following the warning sign",
+    "buggy_crossing": "a horse-drawn buggy is entering or crossing the roadway ahead",
+    "yield": "vehicle reduces speed or stops to give right-of-way",
+    "buggy_cleared": "the horse and buggy are no longer obstructing the vehicle's path"
+  },
+  "visual_dependency": "The natural language generically instructs the driver to watch for a 'moving hazard', but the image is required to identify that the hazard is specifically a horse-drawn buggy."
+}

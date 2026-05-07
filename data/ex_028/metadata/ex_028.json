@@ -1,0 +1,17 @@
+{
+  "id": "ex_028",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign68_\\Sign1_65_Town04_Weather3_Sample23_Seed44\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slippery Surface. In wet weather, drive slowly. Don't speed up or brake quickly. Make turns at slow speeds.",
+  "nl": "Use gentler control inputs and a lower pace on the indicated low-traction roadway segment.",
+  "ltl": "G (slippery_surface_sign_visible -> F (in_slippery_zone & (slow_down & smooth_controls) U clear_of_slippery_zone))",
+  "propositions": {
+    "slippery_surface_sign_visible": "a warning sign indicates slippery pavement conditions ahead",
+    "in_slippery_zone": "the vehicle is inside the roadway section associated with the slippery warning",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "smooth_controls": "the vehicle avoids abrupt braking and abrupt steering inputs",
+    "clear_of_slippery_zone": "the vehicle has fully passed the slippery roadway section"
+  },
+  "visual_dependency": "The statement mentions low traction generally, but the image specifies the slippery-surface warning and local roadway condition that trigger smooth, reduced-speed driving."
+}

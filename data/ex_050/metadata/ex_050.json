@@ -1,0 +1,16 @@
+{
+  "id": "ex_050",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign88_\\Sign66_111_Town04_Weather5_Sample5_Seed5\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Watch for traffic from that direction.",
+  "nl": "In the marked overhead-risk corridor, keep speed moderated and maintain expanded scene monitoring.",
+  "ltl": "G (overhead_hazard_warning_visible -> F (slow_down & expanded_horizon_scan U clear_of_overhead_hazard_zone))",
+  "propositions": {
+    "overhead_hazard_warning_visible": "a sign indicates an overhead movement hazard zone",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "expanded_horizon_scan": "the vehicle broadens visual scanning beyond immediate lane limits",
+    "clear_of_overhead_hazard_zone": "the vehicle has passed beyond the overhead-hazard warning segment"
+  },
+  "visual_dependency": "The NL is intentionally generic; the image provides the specific sign category needed to infer the actual overhead hazard semantics."
+}

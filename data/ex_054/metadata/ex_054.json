@@ -1,0 +1,16 @@
+{
+  "id": "ex_054",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign23_\\Sign1_65_Town04_Weather6_Sample14_Seed15\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Maintain more than a four-second buffer zone between you and a motorcyclist, and increase space when there is: inclement weather, gusty winds, wet or icy roads, bad road conditions such as potholes, gravel roads, and railroad crossings.",
+  "nl": "Across the signed turbulence-prone segment, prioritize control stability over nominal pace.",
+  "ltl": "G (wind_shear_warning_visible -> F (firm_steering_control & reduced_speed U clear_of_wind_shear_segment))",
+  "propositions": {
+    "wind_shear_warning_visible": "a sign indicates a segment prone to sudden wind force changes",
+    "firm_steering_control": "the vehicle maintains deliberate, stable steering corrections against lateral force",
+    "reduced_speed": "the vehicle stays below usual cruising speed for stability",
+    "clear_of_wind_shear_segment": "the vehicle has exited the wind-affected zone"
+  },
+  "visual_dependency": "The NL mentions turbulence risk abstractly; the image identifies the specific wind warning sign and where crosswind instability is expected."
+}

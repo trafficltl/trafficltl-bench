@@ -1,0 +1,16 @@
+{
+  "id": "ex_038",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign56_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "It's against the law to follow a fire truck responding to an emergency closer than 500 feet.",
+  "nl": "Expect priority response or heavy-entry vehicles ahead and yield until they fully clear.",
+  "ltl": "G (priority_vehicle_warning_visible -> (F priority_vehicle_conflict -> F (yield U priority_vehicle_clear)))",
+  "propositions": {
+    "priority_vehicle_warning_visible": "a warning sign indicates emergency or heavy-entry vehicles may enter ahead",
+    "priority_vehicle_conflict": "an emergency/fire-truck/truck vehicle is entering or crossing the ego path",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "priority_vehicle_clear": "the priority-entry vehicle has completely cleared the conflict zone"
+  },
+  "visual_dependency": "The language is broad about priority vehicles; the image identifies the specific sign class and where that entry conflict occurs."
+}

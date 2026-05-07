@@ -1,0 +1,15 @@
+{
+  "id": "ex_004",
+  "source": "IDKB_dataset\\driving_road_data\\America\\sign108_\\Sign66_111_Town04_Weather15_Sample10_Seed10\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "The fastest safe speed you should travel.",
+  "nl": "Do not exceed the advised limit when navigating the upcoming road condition.",
+  "ltl": "G (advisory_sign_visible -> F (max_speed_35 U past_hazard))",
+  "propositions": {
+    "advisory_sign_visible": "yellow advisory speed limit sign is detected",
+    "max_speed_35": "vehicle speed does not exceed 35 MPH",
+    "past_hazard": "the vehicle has completely navigated past the condition the sign warned about"
+  },
+  "visual_dependency": "The natural language mentions an 'advised limit' and a 'road condition', but the image is necessary to read the specific '35 MPH' advisory speed value and to identify the upcoming road geometry."
+}

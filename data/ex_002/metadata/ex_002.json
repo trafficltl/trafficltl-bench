@@ -1,0 +1,16 @@
+{
+  "id": "ex_002",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign28_\\Sign1_65_Town04_Weather25_Sample21_Seed23\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Low Visibility\nWhen driving in low visibility conditions: Turn on your headlights when you turn on your windshield wipers.",
+  "nl": "In the signed reduced-visibility segment, activate stronger conspicuity behavior while proceeding cautiously.",
+  "ltl": "G (low_visibility_warning_visible -> F (wipers_on -> (headlights_on U clear_of_visibility_zone)))",
+  "propositions": {
+    "low_visibility_warning_visible": "a warning sign indicates reduced visibility conditions in this roadway segment",
+    "wipers_on": "windshield wipers are actively operating",
+    "headlights_on": "headlights are turned on for visibility",
+    "clear_of_visibility_zone": "the vehicle has exited the signed low-visibility area"
+  },
+  "visual_dependency": "The NL does not specify the hazard type; the image is required to identify a low-visibility warning context and trigger light-use behavior tied to wiper use."
+}

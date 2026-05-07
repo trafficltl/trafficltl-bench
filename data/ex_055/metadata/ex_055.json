@@ -1,0 +1,16 @@
+{
+  "id": "ex_055",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign96_\\Sign66_111_Town04_Weather5_Sample5_Seed5\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Animal Crossing. The animal pictured on the sign is common in the area; watch for animals crossing the road particularly during twilight and at nighttime.",
+  "nl": "Monitor for the specific wildlife indicated by the warning marker and reduce speed if encountered.",
+  "ltl": "G (bighorn_crossing_sign_visible -> (F bighorn_on_road -> F (slow_down U bighorn_clear)))",
+  "propositions": {
+    "bighorn_crossing_sign_visible": "a wildlife warning sign depicting bighorn sheep is visible",
+    "bighorn_on_road": "a bighorn sheep is on or entering the roadway ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "bighorn_clear": "the bighorn sheep are no longer in the vehicle's conflict path"
+  },
+  "visual_dependency": "The sentence omits which species is involved; the image is required to identify the sign as bighorn sheep crossing and not another wildlife warning."
+}

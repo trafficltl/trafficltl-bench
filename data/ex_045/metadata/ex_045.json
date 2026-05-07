@@ -1,0 +1,16 @@
+{
+  "id": "ex_045",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign63_\\Sign1_65_Town04_Weather10_Sample16_Seed17\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Slow down and watch for children crossing the road. Stop if necessary.",
+  "nl": "In this special-needs child zone, use slower motion and predictive scanning for non-auditory hazard response.",
+  "ltl": "G (hearing_impaired_child_sign_visible -> F (slow_down & predictive_visual_scan U clear_of_hearing_impaired_zone))",
+  "propositions": {
+    "hearing_impaired_child_sign_visible": "a sign indicates a hearing impaired child area",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "predictive_visual_scan": "the vehicle increases visual anticipation because auditory cues may be absent",
+    "clear_of_hearing_impaired_zone": "the vehicle has exited the hearing-impaired-child warning segment"
+  },
+  "visual_dependency": "The text avoids naming the exact sign type; the image is required to identify that this is specifically a hearing impaired child warning."
+}

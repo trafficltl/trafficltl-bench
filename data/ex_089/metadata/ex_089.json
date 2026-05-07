@@ -1,0 +1,16 @@
+{
+  "id": "ex_089",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign54_\\Sign1_65_Town04_Weather1_Sample22_Seed43\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Any driver, bicyclist or pedestrian approaching a railroad-highway crossing must stop if the warning devices are flashing.",
+  "nl": "At the signed rail crossing, riders should transition off the saddle and proceed on foot.",
+  "ltl": "G (bike_dismount_rail_sign_visible -> (F cyclist_at_crossing -> F (cyclist_dismount U cyclist_clears_tracks)))",
+  "propositions": {
+    "bike_dismount_rail_sign_visible": "a sign indicates bicyclists must dismount at the railroad crossing",
+    "cyclist_at_crossing": "a bicyclist is approaching or entering the rail crossing area",
+    "cyclist_dismount": "the bicyclist is off the bicycle and walking it through the crossing",
+    "cyclist_clears_tracks": "the bicyclist and bicycle are fully beyond the rail conflict area"
+  },
+  "visual_dependency": "The NL implies a mode change for riders, but the image is needed to identify the specific dismount-at-railroad sign and the exact crossing context."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ex_010",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign51_\\Sign1_65_Town04_Weather3_Sample23_Seed44\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Advance Warning Sign. This is usually the first sign you see when approaching a highway-railroad crossing.",
+  "nl": "At the upcoming crossing conflict, verify both lateral approaches before committing forward motion.",
+  "ltl": "G (crossing_conflict_visible -> F ((look_left & look_right) U safe_to_proceed))",
+  "propositions": {
+    "crossing_conflict_visible": "the vehicle is at an intersection or crossing where cross traffic may appear",
+    "look_left": "the vehicle performs an explicit check of the left approach for conflicting traffic",
+    "look_right": "the vehicle performs an explicit check of the right approach for conflicting traffic",
+    "safe_to_proceed": "no immediate cross-traffic conflict is present and proceeding is safe"
+  },
+  "visual_dependency": "The text says to verify both approaches, but the image determines where the active crossing conflict exists and what counts as left/right conflict zones."
+}

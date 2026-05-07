@@ -1,0 +1,16 @@
+{
+  "id": "ex_032",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign49_\\Sign1_65_Town04_Weather20_Sample20_Seed22\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "When approaching a highway-railroad crossing, slow down and be ready to stop.",
+  "nl": "Approach the rail/tram crossing cautiously, yielding and confirming the track path is clear before completing the crossing.",
+  "ltl": "G (rail_warning_visible -> F (approaching_tracks U (yield U tracks_clear_and_crossed)))",
+  "propositions": {
+    "rail_warning_visible": "a warning sign indicates railroad/light-rail crossing hazard ahead",
+    "approaching_tracks": "the vehicle is nearing the active rail crossing conflict zone",
+    "yield": "vehicle gives right-of-way and may slow or stop to allow others to proceed",
+    "tracks_clear_and_crossed": "the vehicle has crossed only after the track conflict area became clear"
+  },
+  "visual_dependency": "The NL references rail caution, but the image determines whether this is a railroad/light-rail/skewed crossing warning and where the exact crossing entry lies."
+}

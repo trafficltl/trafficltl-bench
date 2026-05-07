@@ -1,0 +1,15 @@
+{
+  "id": "ex_041",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign83_\\Sign66_111_Town04_Weather13_Sample9_Seed9\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Be prepared to stop especially when following buses or trucks",
+  "nl": "Anticipate abrupt truck stops in the signed corridor and increase stopping margin.",
+  "ltl": "G (stopped_trucks_warning_visible -> F (increase_gap U clear_of_truck_stop_zone))",
+  "propositions": {
+    "stopped_trucks_warning_visible": "a warning sign indicates trucks may be stopped ahead in or near the lane",
+    "increase_gap": "the vehicle increases following distance and stopping margin",
+    "clear_of_truck_stop_zone": "the vehicle has passed the area where stopped-truck conflicts are expected"
+  },
+  "visual_dependency": "The text mentions stopped trucks broadly, but the image identifies the specific warning sign and the roadway segment where truck queuing risk applies."
+}

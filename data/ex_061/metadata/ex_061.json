@@ -1,0 +1,16 @@
+{
+  "id": "ex_061",
+  "source": "IDKB_datset\\driving_road_data\\America\\sign101_\\Sign1_65_Town04_Weather8_Sample15_Seed16\\rgb_front",
+  "jurisdiction": "Florida",
+  "handbook_source": "https://www.flhsmv.gov/pdf/handbooks/englishdriverhandbook.pdf",
+  "rule_text": "Look for possible danger.",
+  "nl": "Within the signed terrain-instability segment, maintain hazard anticipation and conservative speed.",
+  "ltl": "G (rockfall_area_sign_visible -> F (slow_down & edge_slope_scan U clear_of_rockfall_area))",
+  "propositions": {
+    "rockfall_area_sign_visible": "a warning sign indicates a rockfall-prone area ahead",
+    "slow_down": "vehicle reduces its speed below the current level",
+    "edge_slope_scan": "the vehicle scans shoulder, slope, and lane edges for debris risk",
+    "clear_of_rockfall_area": "the vehicle has passed beyond the rockfall warning segment"
+  },
+  "visual_dependency": "The rule text is intentionally generic; the image determines that the danger type is rockfall area and localizes where debris hazards may emerge."
+}
